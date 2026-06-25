@@ -1,0 +1,168 @@
+# LICENSE - Create this in ROOT folder
+
+SOFTWARE LICENSE AGREEMENT
+CodeSentry Java Security Scanner
+Copyright (c) 2026 Afshan Qasim. All rights reserved.
+
+---
+
+## 1. FREE TRIAL PERIOD
+
+Each user is granted a FREE TRIAL PERIOD of 2 MONTHS from the date of first installation.
+
+During the Free Trial Period:
+
+- Full functionality is enabled
+- All 85+ Java vulnerability detectors are active
+- Unlimited scans are allowed
+- AST-based analysis is enabled
+- Taint tracking is enabled
+- Commercial use is permitted for evaluation
+
+The Free Trial Period starts on the date the Software is first installed
+and ends 60 days later.
+
+## 2. POST-FREE TRIAL PERIOD
+
+After the 2-month Free Trial Period ends, the Software will transition
+to a commercial license model.
+
+### FREE TIER (Limited)
+
+- Basic Java vulnerability scanning only
+- 10 detectors (basic security issues)
+- Limited to 100 lines per scan
+- No AST-based deep analysis
+- No taint tracking
+- No support
+
+### PRO TIER (Paid)
+
+- Full functionality restored
+- All 85+ Java vulnerability detectors
+- Unlimited file scans
+- AST-based analysis
+- Taint tracking
+- CWE/OWASP mapping
+- Priority email support
+- Regular updates
+
+## 3. GRANT OF LICENSE
+
+During the Free Trial Period, Licensor grants you a non-exclusive,
+non-transferable license to use the Software for evaluation purposes.
+
+## 4. RESTRICTIONS
+
+You are NOT permitted to:
+
+a) Copy, modify, or create derivative works of the Software
+b) Reverse engineer, decompile, or disassemble the Software
+c) Distribute, sublicense, rent, lease, or lend the Software
+d) Remove any proprietary notices or labels from the Software
+e) Share the Software with third parties
+f) Use the Software to build competing products or services
+g) Use the Software for commercial purposes after the Free Trial Period without a paid license
+
+## 5. INTELLECTUAL PROPERTY
+
+The Software is protected by copyright laws and international copyright treaties.
+All title and copyrights in and to the Software are owned by Licensor.
+
+This includes, but is not limited to:
+
+- Java AST analysis rules and logic
+- Taint tracking engine and algorithms for Java
+- Java vulnerability detection patterns
+- Regex rules and matching logic for Java
+- Framework-specific detection rules (Spring, Servlet, Android)
+- Software architecture and design
+
+## 6. CONFIDENTIALITY
+
+The Software contains proprietary and confidential information of Licensor.
+You agree to maintain the confidentiality of the Software and not to disclose
+any information about the Software, its architecture, source code, detection
+rules, algorithms, or operation to any third party.
+
+## 7. TERMINATION
+
+Without prejudice to any other rights, Licensor may terminate this Agreement
+if you fail to comply with the terms and conditions of this Agreement.
+Upon termination, you must destroy all copies of the Software.
+
+## 8. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. LICENSOR
+DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+AND NONINFRINGEMENT.
+
+## 9. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT,
+OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES
+FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS
+INFORMATION, OR ANY OTHER PECUNIARY LOSS) ARISING OUT OF THE USE OF OR
+INABILITY TO USE THE SOFTWARE.
+
+## 10. GOVERNING LAW
+
+This Agreement shall be governed by the laws of Islamic Republic of Pakistan.
+
+## 11. COMMERCIAL USE
+
+Commercial use of the Software after the Free Trial Period requires a
+separate Commercial License Agreement.
+
+Contact afshanqasim349@gmail.com for licensing information.
+
+## 12. ACKNOWLEDGMENT
+
+By installing or using the Software, you acknowledge that you have read
+this Agreement, understand it, and agree to be bound by its terms and conditions.
+
+---
+
+## Free Trial Terms
+
+| Term               | Detail                           |
+| ------------------ | -------------------------------- |
+| **Trial Duration** | 2 Months (60 days)               |
+| **Start Date**     | Date of first installation       |
+| **End Date**       | 60 days after first installation |
+| **Features**       | Full features enabled            |
+| **Commercial Use** | Permitted during trial           |
+
+---
+
+## Post-Trial Pricing
+
+| Tier           | Price     | Features                                               |
+| -------------- | --------- | ------------------------------------------------------ |
+| **FREE**       | $0        | Basic Java scanning (10 detectors, 100 lines)          |
+| **PRO**        | $49/year  | Full Java analysis, AST, taint tracking, 85+ detectors |
+| **TEAM**       | $299/year | Up to 10 developers, priority support                  |
+| **ENTERPRISE** | Custom    | Unlimited, custom rules, dedicated support             |
+
+---
+
+## Java Vulnerability Detectors Included
+
+The PRO tier includes all 85+ Java vulnerability detectors:
+
+| Category      | Detectors                                                       |
+| ------------- | --------------------------------------------------------------- |
+| **Injection** | SQL Injection, Command Injection, LDAP Injection, Log Injection |
+| **Critical**  | JNDI Injection, XXE, Insecure Deserialization, Zip Slip         |
+| **Web**       | XSS, Open Redirect, SSRF                                        |
+| **Crypto**    | Weak Crypto, Hardcoded Keys, Static IV                          |
+| **Auth**      | Session Fixation, Missing Authorization, Weak Random            |
+| **Android**   | WebView XSS, Intent Injection, SQLite Injection                 |
+| **Quality**   | Hardcoded Credentials, printStackTrace, Empty Catch             |
+
+---
+
+For commercial licensing inquiries, contact: **afshanqasim349@gmail.com**
+
+---

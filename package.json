@@ -1,0 +1,145 @@
+{
+  "name": "codesentry-java-scanner",
+  "displayName": "CodeSentry Java Security Scanner",
+  "description": "AI-powered Java vulnerability detection with AST analysis & taint tracking",
+  "version": "0.1.1",
+  "license": "SEE LICENSE IN LICENSE",
+  "publisher": "afshanqasim",
+  "icon": "resources/icon.jpeg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Afshan738/codesentry-vscode-java"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Linters",
+    "Security",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "security",
+    "java",
+    "vulnerability",
+    "scanner",
+    "static-analysis",
+    "code-sentry",
+    "sast"
+  ],
+  "activationEvents": [
+    "onLanguage:java",
+    "onCommand:codesentry.scanJava",
+    "onCommand:codesentry.scanJavaFile",
+    "onCommand:codesentry.scanJavaProject"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codesentry.scanJava",
+        "title": "Scan Java Code",
+        "category": "CodeSentry",
+        "icon": "$(search)"
+      },
+      {
+        "command": "codesentry.scanJavaFile",
+        "title": "Scan Current Java File",
+        "category": "CodeSentry",
+        "icon": "$(file-code)"
+      },
+      {
+        "command": "codesentry.scanJavaProject",
+        "title": "Scan Java Project",
+        "category": "CodeSentry",
+        "icon": "$(project)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "codesentry.scanJavaFile",
+        "key": "ctrl+shift+j",
+        "when": "editorTextFocus && editorLangId == java"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "codesentry.scanJava",
+          "group": "navigation",
+          "when": "editorLangId == java"
+        }
+      ],
+      "command-palette": [
+        {
+          "command": "codesentry.scanJava",
+          "when": "editorLangId == java"
+        },
+        {
+          "command": "codesentry.scanJavaFile",
+          "when": "editorLangId == java"
+        },
+        {
+          "command": "codesentry.scanJavaProject"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "CodeSentry",
+      "properties": {
+        "codesentry.scanOnSave": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically scan Java files when saved"
+        },
+        "codesentry.detectors": {
+          "type": "array",
+          "default": [
+            "all"
+          ],
+          "description": "List of detectors to run (all, sql-injection, command-injection, etc.)"
+        },
+        "codesentry.severityThreshold": {
+          "type": "string",
+          "enum": [
+            "Critical",
+            "High",
+            "Medium",
+            "Low"
+          ],
+          "default": "High",
+          "description": "Minimum severity level to report"
+        },
+        "codesentry.maxFileSize": {
+          "type": "number",
+          "default": 1024,
+          "description": "Maximum file size in KB to scan"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/glob": "^8.0.0",
+    "@types/mocha": "^10.0.1",
+    "@types/node": "20.x",
+    "@types/vscode": "^1.80.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@vscode/test-electron": "^2.3.0",
+    "eslint": "^8.0.0",
+    "glob": "^10.0.0",
+    "mocha": "^10.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "fs-extra": "^11.0.0",
+    "vsce": "^2.15.0"
+  }
+}

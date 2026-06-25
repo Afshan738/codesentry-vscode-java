@@ -1,0 +1,44 @@
+# .vscodeignore - Create this in ROOT folder
+
+# VS Code files
+.vscode/**
+.vscode-test/**
+*.vsix
+
+# TypeScript source
+src/**
+tsconfig.json
+*.ts
+!*.d.ts
+
+# Python files (only include what's needed)
+!python/server.py
+!python/requirements.txt
+!python/detectors/**
+
+# Test files
+tests/**
+examples/**
+
+# Documentation
+*.md
+!README.md
+!LICENSE
+
+# Git
+.git/**
+.gitignore
+.gitattributes
+
+# Node modules
+node_modules/**
+!node_modules/fs-extra/**
+!node_modules/vsce/**
+
+# Build outputs
+out/test/**
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
